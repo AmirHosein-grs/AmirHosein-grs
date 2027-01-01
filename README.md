@@ -1,35 +1,37 @@
-<h2 align="left">Hi 👋! My name is Amirhosein and I'm a Fullstack Web developer.</h2>
+# Amirhosein Garoosi
 
-###
+**Frontend Engineer · React, Next.js & TypeScript**  
+Mashhad, Iran · Open to remote engineering roles
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Amirhosein-grs&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Amirhosein-grs&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+I build software for a café I help run with my family. Working shifts at Café Kahlo gives me a useful way to test design decisions. When the menu changes during a busy evening, I get to see how quickly someone can update it and what customers see on their phones.
 
-###
+My background in graphic design shapes how I work on typography, motion, and right-to-left interfaces. I also work on the APIs, databases, and deployment pipelines behind those interfaces.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-</div>
+<!-- Add [Portfolio](https://amirhoseingaroosi.ir) here once the public site is live. -->
 
-###
+## Selected work
 
-<br clear="both">
+### Café Kahlo · In use at our family café
 
-<img src="https://raw.githubusercontent.com/Amirhosein-grs/Amirhosein-grs/output/snake.svg" alt="Snake animation" />
+I built the digital menu, reservations, and a music queue where guests can request tracks. I maintain the app on a Linux server with Docker, MongoDB, and MinIO.
 
-###
+I'm building the next version with PostgreSQL and Prisma. One problem I'm working on is how to split a bill among guests, apply each person's discount to their share, and keep the totals correct after a refund.
+
+### Bilingual portfolio · Persian and English
+
+I built a statically exported Next.js site with a technical article library. A verification script checks that each article in the catalog has a corresponding HTML page in the export.
+
+## Tools I use
+
+| Area | Stack |
+| --- | --- |
+| Interfaces | TypeScript, React, Next.js, Tailwind CSS, Motion |
+| Data and forms | TanStack Query, Zustand, React Hook Form, Zod |
+| Backend | Node.js, PostgreSQL, Prisma, MongoDB |
+| Testing and delivery | Playwright, Vitest, Docker, GitHub Actions, Nginx |
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Amirhosein-grs/Amirhosein-grs/output/snake.svg" width="100%" alt="An animated snake moving across my GitHub contribution calendar" />
+</p>
